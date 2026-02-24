@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## AI-Powered Support Assistant
 
 A full-stack assignment project with:
@@ -85,3 +86,7 @@ cd frontend
 npm run dev -- --host 0.0.0.0 --port 5173
 ```
 
+=======
+# AI-Powered-Support-Assistant
+AI-Powered Support Assistant is a smart application that automates customer support by understanding user queries and providing accurate, context-aware responses. It connects with backend APIs and LLM models to deliver real-time help, improve efficiency, and enhance user experience.
+>>>>>>> 23d9f4f6c742f2efc7cb6a375e924927477e482b

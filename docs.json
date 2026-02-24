@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Reset Password",
+    "content": "Users can reset password from Settings > Security. After choosing a new password, click Save Changes to apply it."
+  },
+  {
+    "title": "Refund Policy",
+    "content": "Refunds are allowed within 7 days of purchase. To request a refund, contact support with your order ID."
+  },
+  {
+    "title": "Change Email Address",
+    "content": "To change your email address, go to Settings > Profile and update the Email field, then verify the new address via the confirmation email."
+  },
+  {
+    "title": "Delete Account",
+    "content": "To delete your account, go to Settings > Account and select Delete Account. Account deletion is permanent and cannot be undone."
+  },
+  {
+    "title": "Two-Factor Authentication (2FA)",
+    "content": "Enable 2FA from Settings > Security > Two-Factor Authentication. You can use an authenticator app to generate verification codes."
+  }
+]

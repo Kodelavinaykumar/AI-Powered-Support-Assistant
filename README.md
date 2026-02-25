@@ -1,5 +1,6 @@
-<<<<<<< HEAD
 ## AI-Powered Support Assistant
+
+AI-Powered Support Assistant is a smart full-stack application that automates customer support by understanding user queries and providing accurate, context-aware responses based strictly on product documentation.
 
 A full-stack assignment project with:
 - **Frontend**: React (Vite)
@@ -11,15 +12,15 @@ The assistant answers *only* from `docs.json`; if a question is not covered, it 
 
 ---
 
-## How to Run the Project
+## How to Run the Project Locally
 
 ### 1. Prerequisites
 
-- Node.js 18+ (you are using Node 20, which is fine)
+- Node.js 18+ (Node 20 is recommended)
 
-### 2. Clone / Open the Project
+### 2. Project Location
 
-Place the project at:
+Place the project at (or adjust paths accordingly):
 
 ```text
 D:\AI-Powered Support Assistant
@@ -85,8 +86,3 @@ npm run start
 cd frontend
 npm run dev -- --host 0.0.0.0 --port 5173
 ```
-
-=======
-# AI-Powered-Support-Assistant
-AI-Powered Support Assistant is a smart application that automates customer support by understanding user queries and providing accurate, context-aware responses. It connects with backend APIs and LLM models to deliver real-time help, improve efficiency, and enhance user experience.
->>>>>>> 23d9f4f6c742f2efc7cb6a375e924927477e482b
